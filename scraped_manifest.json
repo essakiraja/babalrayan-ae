@@ -1,0 +1,44 @@
+{
+  "source_url": "https://www.google.com/maps/place/Bab+Al+Rayan+Restaurant+%26+Cafeteria/@24.4717364",
+  "title": "\u062e\u0631\u0627\u0626\u0637 \u202aGoogle\u202c\u200f\u200f",
+  "brand_name": "Google Maps",
+  "description": "Find local businesses, view maps and get driving directions in Google Maps.",
+  "headlines": [],
+  "nav_links": [],
+  "body_paragraphs": [],
+  "reviews": [],
+  "crawled_pages": [
+    "https://www.google.com/maps/place/Bab+Al+Rayan+Restaurant+%26+Cafeteria/@24.4717364"
+  ],
+  "contact_info": {},
+  "assets": [
+    {
+      "original_url": "https://maps.google.com/maps/api/staticmap?center=24.4819538%2C54.3588352&zoom=14&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=xyfnUHPN2K3c7jPly_jl0wCnIHc",
+      "local_path": "/assets/scraped/staticmap.png",
+      "filename": "staticmap.png",
+      "width": 900,
+      "height": 900,
+      "aspect_ratio": "1:1",
+      "format": "PNG",
+      "file_size_bytes": 238431,
+      "category": "logo",
+      "recommended_fit": "Navbar & Brand Header (max-h-12 w-auto object-contain)",
+      "css_classes": "h-12 w-auto object-contain",
+      "alt_text": "Brand Hero"
+    },
+    {
+      "original_url": "https://www.google.com/images/branding/product/ico/web_maps_icon_32dp.ico",
+      "local_path": "/assets/scraped/web_maps_icon_32dp.ico.png",
+      "filename": "web_maps_icon_32dp.ico.png",
+      "width": 32,
+      "height": 32,
+      "aspect_ratio": "1:1",
+      "format": "PNG",
+      "file_size_bytes": 1469,
+      "category": "logo",
+      "recommended_fit": "Navbar & Brand Header (max-h-12 w-auto object-contain)",
+      "css_classes": "h-12 w-auto object-contain",
+      "alt_text": "Favicon Logo"
+    }
+  ]
+}
