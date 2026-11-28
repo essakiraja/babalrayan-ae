@@ -8,7 +8,7 @@ export const siteData: SiteData = {
     { label: 'Reserve', href: '#reserve', isCta: true },
   ],
   hero: {
-    badge: 'Authentic Emirati & Khaleeji Cuisine • Khalidiyah',
+    badge: 'Authentic Middle Eastern Cuisine • Khalidiyah',
     title: 'Where Heritage Meets',
     titleAccent: 'Hospitality',
     subtitle: 'Experience the warmth of traditional flavors — from sunrise balaleet to midnight karak — in a majlis atmosphere that feels like home.',
@@ -107,12 +107,12 @@ export const siteData: SiteData = {
     title: 'Our Heritage',
     subtitle: 'Three Decades of Flavor, Family & Tradition',
     paragraphs: [
-      'Founded in 1994 by the Al Mansoori family, Bab Al Rayan began as a humble cafeteria serving workers and travelers on the Khalidiyah–Dubai road. The name — "Gate of Irrigation" — honors the ancient falaj water channels that gave life to this oasis city.',
-      'Today, the second generation preserves every recipe: the slow-stirred foul, the hand-rolled chebab, the karak brewed in copper dallahs. Locals still claim the best breakfast in the Eastern Region; tourists discover us through word of mouth.',
-      'We remain a family table — no shortcuts, no frozen patties, no compromise. Just honest food, generous portions, and a door that never closes.',
+      'Established in Khalidiyah, Bab Al Rayan has been serving authentic Middle Eastern flavors for over three decades. What began as a local gathering spot has become a culinary landmark where generations come together.',
+      'Our kitchen honors time-honored recipes from across the region — Emirati classics like balaleet and chebab, Levantine favorites like foul medames and shakshuka, and Khaleeji specialties including machboos and mixed grills. Every dish is prepared fresh daily with premium ingredients.',
+      'From the first karak at dawn to the last mixed grill at midnight, we remain committed to honest food, generous portions, and the warm hospitality that defines Middle Eastern culture. Our doors never close for those seeking a taste of home.',
     ],
     image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450"%3E%3Crect fill="%231c1a16" width="600" height="450"/%3E%3Cg fill="none" stroke="%23f59e0b" stroke-width="1" opacity="0.1"%3E%3Cpath d="M0 0h600v450H0z"/%3E%3C/g%3E%3Ctext x="300" y="200" text-anchor="middle" fill="%23f59e0b" font-family="serif" font-size="32" font-weight="bold" opacity="0.3"%3EBab Al Rayan%3C/text%3E%3Ctext x="300" y="240" text-anchor="middle" fill="%23f59e0b" font-family="serif" font-size="18" opacity="0.2"%3EKhalidiyah, Abu Dhabi%3C/text%3E%3C/svg%3E',
-    imageAlt: 'Bab Al Rayan dining atmosphere with families enjoying traditional Emirati breakfast',
+    imageAlt: 'Bab Al Rayan dining atmosphere with families enjoying traditional Middle Eastern breakfast',
   },
   stats: [
     { label: 'Years Serving', value: '30+' },
@@ -151,9 +151,9 @@ export const siteData: SiteData = {
     mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.5!2d54.3469626!3d24.4715193!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5e660a9975c20b%3A0xb60e6a62f0e917fb!2sBab%20Al%20Rayan%20Restaurant%20%26%20Cafeteria!5e0!3m2!1sen!2sae!4v1699999999999',
   },
   footer: {
-    logo: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"%3E%3Ccircle cx="60" cy="60" r="55" fill="%231c1a16" stroke="%23f59e0b" stroke-width="2"/%3E%3Ctext x="60" y="72" text-anchor="middle" fill="%23f59e0b" font-family="serif" font-size="24" font-weight="bold"%3EBAR%3C/text%3E%3Ctext x="60" y="92" text-anchor="middle" fill="%23f59e0b" font-family="serif" font-size="10" opacity="0.7"%3EST. 194%3C/text%3E%3C/svg%3E',
+    logo: './assets/scraped/mMvhX4currF.webp',
     logoAlt: 'Bab Al Rayan Restaurant & Cafeteria',
-    description: 'Serving authentic Emirati & Khaleeji flavors since 1994. Open 24/7 for breakfast, lunch, dinner, and late-night cravings.',
+    description: 'Serving authentic Middle Eastern flavors since 1994. Open 24/7 for breakfast, lunch, dinner, and late-night cravings.',
     quickLinks: [
       { label: 'Menu', href: '#menu' },
       { label: 'Heritage', href: '#heritage' },
@@ -167,7 +167,7 @@ export const siteData: SiteData = {
       mapUrl: 'https://maps.app.goo.gl/babalrayan',
     },
     social: [
-      { platform: 'Instagram', url: 'https://instagram.com/babalrayan', icon: 'Instagram' },
+      { platform: 'Instagram', url: 'https://instagram.com/babalrayan.res', icon: 'Instagram' },
       { platform: 'Twitter', url: 'https://twitter.com/babalrayan', icon: 'Twitter' },
       { platform: 'WhatsApp', url: 'https://wa.me/97137654321', icon: 'MessageCircle' },
       { platform: 'Google Maps', url: 'https://maps.app.goo.gl/babalrayan', icon: 'MapPin' },

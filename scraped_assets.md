@@ -1,13 +1,17 @@
-# Site Intelligence & Asset Manifest: Google Maps
-**Source URL:** https://www.google.com/maps/place/Bab+Al+Rayan+Restaurant+%26+Cafeteria/@24.4717364
-**Extracted Brand Title:** خرائط ‪Google‬‏‏
-**Meta Description:** Find local businesses, view maps and get driving directions in Google Maps.
+# Site Intelligence & Asset Manifest: Instagram
+**Source URL:** https://www.instagram.com/babalrayan.res/?hl=en
+**Extracted Brand Title:** Instagram
 
 ## Analyzed Media Assets & Dimension Specifications
 | Category | Local Path (use in img src) | Alt / Context | Dimensions | Aspect Ratio | Recommended Fit & Styling |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **LOGO** | `./assets/scraped/staticmap.png` | Brand Hero | 900×900px | `1:1` | `h-12 w-auto object-contain` |
-| **LOGO** | `./assets/scraped/web_maps_icon_32dp.ico.png` | Favicon Logo | 32×32px | `1:1` | `h-12 w-auto object-contain` |
+| **LOGO** | `./assets/scraped/rzWiSjZRxk5.webp` | Favicon Logo | 32×32px | `1:1` | `h-12 w-auto object-contain` |
+| **LOGO** | `./assets/scraped/f01UdNyJjJj.webp` | Favicon Logo | 76×76px | `1:1` | `h-12 w-auto object-contain` |
+| **LOGO** | `./assets/scraped/mMvhX4currF.webp` | Favicon Logo | 120×120px | `1:1` | `h-12 w-auto object-contain` |
+| **LOGO** | `./assets/scraped/5OCV_xUyQ5h.webp` | Favicon Logo | 152×152px | `1:1` | `h-12 w-auto object-contain` |
+| **LOGO** | `./assets/scraped/MptwNl-B2pS.webp` | Favicon Logo | 167×167px | `1:1` | `h-12 w-auto object-contain` |
+| **LOGO** | `./assets/scraped/icwX0xAk0pz.webp` | Favicon Logo | 180×180px | `1:1` | `h-12 w-auto object-contain` |
+| **LOGO** | `./assets/scraped/QaBlI0OZiks.ico.png` | Favicon Logo | 32×32px | `1:1` | `h-12 w-auto object-contain` |
 
 ### Developer & Designer Directives for Ingested Assets:
 1. **Use Relative `./assets/scraped/...` Paths**: Because `vite.config.ts` uses `base: './'`, always reference local scraped assets as `./assets/scraped/<filename>` (NEVER `/assets/...`).

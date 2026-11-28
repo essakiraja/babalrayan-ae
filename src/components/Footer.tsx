@@ -12,7 +12,7 @@ export default function Footer() {
   ];
 
   const socialLinks: SocialLink[] = [
-    { platform: 'Instagram', url: 'https://instagram.com', icon: 'camera' },
+    { platform: 'Instagram', url: 'https://instagram.com/babalrayan.res', icon: 'camera' },
     { platform: 'Facebook', url: 'https://facebook.com', icon: 'share2' },
     { platform: 'Twitter', url: 'https://twitter.com', icon: 'message-circle' },
     { platform: 'Google Maps', url: 'https://maps.google.com', icon: 'globe' },
@@ -59,7 +59,7 @@ export default function Footer() {
               <span className="font-serif text-2xl font-medium text-sand-50 tracking-tight">Bab Al Rayan</span>
             </a>
             <p className="text-sand-300/70 text-base leading-relaxed mb-6 font-light tracking-wide">
-              Authentic Emirati & Khaleeji cuisine served with traditional hospitality in the heart of Khalidiyah.
+              Authentic Middle Eastern cuisine served with traditional hospitality in the heart of Khalidiyah.
             </p>
             <div className="flex items-center gap-6">
               <a
