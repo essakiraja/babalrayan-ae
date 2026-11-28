@@ -19,10 +19,10 @@ export default function Footer() {
   ];
 
   const contactInfo = {
-    address: 'Al Ain, Abu Dhabi, United Arab Emirates',
-    phone: '+971 3 765 4321',
-    email: 'info@babalrayan.ae',
-    mapUrl: 'https://maps.google.com/?q=Bab+Al+Rayan+Restaurant+Al+Ain',
+    address: siteData.contact.address,
+    phone: siteData.contact.phone,
+    email: siteData.contact.email,
+    mapUrl: siteData.contact.mapUrl,
   };
 
   const footerNav = [
@@ -55,11 +55,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="lg:col-span-1">
             <a href="#hero" className="flex items-center gap-2 mb-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-sand-900 rounded-md" aria-label="Bab Al Rayan Home">
-              <img src="./assets/scraped/web_maps_icon_32dp.ico.png" alt="" className="h-10 w-auto object-contain" />
+              <img src={siteData.footer.logo} alt="" className="h-10 w-auto object-contain" />
               <span className="font-serif text-2xl font-medium text-sand-50 tracking-tight">Bab Al Rayan</span>
             </a>
             <p className="text-sand-300/70 text-base leading-relaxed mb-6 font-light tracking-wide">
-              Authentic Emirati & Khaleeji cuisine served with traditional hospitality in the heart of Al Ain.
+              Authentic Emirati & Khaleeji cuisine served with traditional hospitality in the heart of Khalidiyah.
             </p>
             <div className="flex items-center gap-6">
               <a
@@ -70,7 +70,7 @@ export default function Footer() {
                 aria-label="Find us on Google Maps"
               >
                 <MapPin className="h-5 w-5" aria-hidden="true" />
-                <span className="text-sm font-medium">Al Ain, UAE</span>
+                <span className="text-sm font-medium">Khalidiyah, UAE</span>
               </a>
             </div>
           </div>

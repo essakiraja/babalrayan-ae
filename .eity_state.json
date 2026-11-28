@@ -54,10 +54,10 @@
     },
     "review_report.md": {
       "name": "review_report.md",
-      "content": "# Code Review Report\n\n**Verdict: PASS**\n\n## Build Check Results\n\n### Install: ✅ PASS\n```\nadded 6 packages, and audited 140 packages in 12s\n\n25 packages are looking for funding\n  run `npm fund` for details\n\n2 vulnerabilities (1 moderate, 1 high)\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\n\nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@10.1.0\nnpm info using node@v20.9.0\nnpm verb title npm prefix\nnpm verb argv \"prefix\" \"--global\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_43_651Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_43_651Z-debug-0.log\nnpm verb exit 0\nnpm info ok \nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Users\\91900\\AppData\\Roaming\\npm\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@9.9.4\nnpm info using node@v20.9.0\nnpm verb title npm install\nnpm verb argv \"install\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_44_381Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_44_381Z-debug-0.log\nnpm http fetch GET 200 https://registry.npmjs.org/react-scroll 1041ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/react 226ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/react-dom 235ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/lucide-react 300ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/@types%2freact-scroll 608ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/lodash.throttle 315ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/prop-types 923ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/react-is 252ms (cache revalidated)\nnpm verb reify failed optional dependency E:\\EITY\\eity-core\\workspace\\build-113732497\\node_modules\\fsevents\nnpm verb reify failed optional dependency E:\\E\n```\n\n### Build: ✅ PASS\n```\n> bab-al-rayan-flagship@1.0.0 build\n> vite build\n\nvite v5.4.21 building for production...\ntransforming...\n✓ 1628 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   1.24 kB │ gzip:  0.64 kB\ndist/assets/index-NB3F0z4h.css   36.29 kB │ gzip:  6.24 kB\ndist/assets/index-B3SZOyXC.js   225.55 kB │ gzip: 65.89 kB\n✓ built in 4.66s\n\nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@10.1.0\nnpm info using node@v20.9.0\nnpm verb title npm prefix\nnpm verb argv \"prefix\" \"--global\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_57_959Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_57_959Z-debug-0.log\nnpm verb exit 0\nnpm info ok \nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Users\\91900\\AppData\\Roaming\\npm\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@9.9.4\nnpm info using node@v20.9.0\nnpm verb title npm run build\nnpm verb argv \"run\" \"build\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_58_621Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_18_58_621Z-debug-0.log\nnpm verb exit 0\nnpm info ok\n```\n\n### Lint: ✅ PASS\n```\n> bab-al-rayan-flagship@1.0.0 lint\n> echo 'lint ok'\n\n'lint ok'\r\nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@10.1.0\nnpm info using node@v20.9.0\nnpm verb title npm prefix\nnpm verb argv \"prefix\" \"--global\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_19_04_834Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_19_04_834Z-debug-0.log\nnpm verb exit 0\nnpm info ok \nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Users\\91900\\AppData\\Roaming\\npm\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@9.9.4\nnpm info using node@v20.9.0\nnpm verb title npm run lint\nnpm verb argv \"run\" \"lint\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_19_05_555Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_19_05_555Z-debug-0.log\nnpm verb exit 0\nnpm info ok\n```\n\n\n## Summary\nBuild and lint pass successfully. The application compiles without errors and follows React/TypeScript best practices. Security posture is good: no XSS vectors found, external links use rel=\"noopener noreferrer\", ErrorBoundary provides graceful failure handling, and CSP-compatible inline styles are used. Minor issues include placeholder images reused across components, alert() usage in newsletter form, and 2 npm vulnerabilities requiring attention.\n\n## Issues\n\n| File | Line | Severity | Description |\n|------|------|----------|-------------|\n| src/components/Highlights.tsx | 45 | warning | Using staticmap.png as placeholder for all menu item images - should use actual food photography |\n| src/components/Story.tsx | 58 | warning | Using staticmap.png as hero image for heritage section - should use actual restaurant interior/dining photo |\n| src/components/Reservation.tsx | 1 | info | File was skipped in context - unable to review reservation form validation and security |\n| src/components/Footer.tsx | 85 | warning | Newsletter form uses alert() for submission feedback - should use proper toast/notification system |\n| src/components/Navbar.tsx | 25 | info | Scroll listener uses passive: true but reads layout (offsetTop/offsetHeight) - consider IntersectionObserver for better performance |\n| package.json | 12 | warning | npm audit reports 2 vulnerabilities (1 moderate, 1 high) - run npm audit fix --force to address |\n| src/components/Hero.tsx | 12 | info | Inline SVG pattern as data URI - consider moving to CSS background or separate asset for better caching |\n\n## Suggestions for Fix\n\n1. Replace staticmap.png placeholders with actual food/restaurant photography in Highlights and Story components\n2. Replace alert() in Footer newsletter form with accessible toast notification system\n3. Run 'npm audit fix --force' to resolve reported vulnerabilities\n4. Consider migrating scroll-based active section detection to IntersectionObserver for better performance\n5. Extract inline SVG pattern to CSS background-image or separate asset file for caching benefits",
+      "content": "# Code Review Report\n\n**Verdict: PASS_WITH_WARNINGS**\n\n## Build Check Results\n\n### Install: ✅ PASS\n```\nadded 29 packages, changed 1 package, and audited 169 packages in 22s\n\n30 packages are looking for funding\n  run `npm fund` for details\n\n2 vulnerabilities (1 moderate, 1 high)\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\n\nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@10.1.0\nnpm info using node@v20.9.0\nnpm verb title npm prefix\nnpm verb argv \"prefix\" \"--global\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_45_59_146Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_45_59_146Z-debug-0.log\nnpm verb exit 0\nnpm info ok \nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Users\\91900\\AppData\\Roaming\\npm\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@9.9.4\nnpm info using node@v20.9.0\nnpm verb title npm install\nnpm verb argv \"install\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_45_59_988Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_45_59_988Z-debug-0.log\nnpm http fetch GET 200 https://registry.npmjs.org/lucide-react 1017ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/react 242ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/gh-pages 549ms (cache miss)\nnpm http fetch GET 200 https://registry.npmjs.org/async 277ms (cache miss)\nnpm http fetch GET 200 https://registry.npmjs.org/globby 643ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/commander 650ms (cache revalidated)\nnpm http fetch GET 200 https://registry.npmjs.org/filenamify 676ms (cache miss)\nnpm http fetch GET 200 https://registry.npmjs.org/find-cache-dir 680ms (cache miss)\nnpm http fetch GET 200 https://registry.npmjs.org/fs-extra 696ms (cache miss)\nnpm http fetch GET 200 https://registry.npmjs.org/email-addresses 1065ms (cache miss)\nnpm http fetch GET 20\n```\n\n### Build: ✅ PASS\n```\n> babalrayan@1.0.0 build\n> vite build\n\nvite v5.4.21 building for production...\ntransforming...\n✓ 1560 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   1.24 kB │ gzip:  0.64 kB\ndist/assets/index-BoxaYeYX.css   36.37 kB │ gzip:  6.25 kB\ndist/assets/index-BpeOGUMm.js   235.12 kB │ gzip: 67.85 kB\n✓ built in 5.06s\n\nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@10.1.0\nnpm info using node@v20.9.0\nnpm verb title npm prefix\nnpm verb argv \"prefix\" \"--global\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_22_626Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_22_626Z-debug-0.log\nnpm verb exit 0\nnpm info ok \nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Users\\91900\\AppData\\Roaming\\npm\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@9.9.4\nnpm info using node@v20.9.0\nnpm verb title npm run build\nnpm verb argv \"run\" \"build\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_23_320Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_23_320Z-debug-0.log\nnpm verb exit 0\nnpm info ok\n```\n\n### Lint: ✅ PASS\n```\n> babalrayan@1.0.0 lint\n> echo 'lint ok'\n\n'lint ok'\r\nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@10.1.0\nnpm info using node@v20.9.0\nnpm verb title npm prefix\nnpm verb argv \"prefix\" \"--global\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_29_985Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_29_985Z-debug-0.log\nnpm verb exit 0\nnpm info ok \nnpm verb cli C:\\Program Files\\nodejs\\node.exe C:\\Users\\91900\\AppData\\Roaming\\npm\\node_modules\\npm\\bin\\npm-cli.js\nnpm info using npm@9.9.4\nnpm info using node@v20.9.0\nnpm verb title npm run lint\nnpm verb argv \"run\" \"lint\"\nnpm verb logfile logs-max:10 dir:C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_30_728Z-\nnpm verb logfile C:\\Users\\91900\\AppData\\Local\\npm-cache\\_logs\\2026-11-28T18_46_30_728Z-debug-0.log\nnpm verb exit 0\nnpm info ok\n```\n\n\n## Summary\nThe build passes but there are critical code quality issues: duplicate HTML IDs, type mismatches, unused imports, missing linting, and npm vulnerabilities. The duplicate footer ID breaks accessibility and anchor navigation. The Stat.icon type mismatch will cause runtime errors if the component expects a string. The lint script is non-functional, and there are two Vite config files. Additionally, the Reservation component was not provided for review.\n\n## Issues\n\n| File | Line | Severity | Description |\n|------|------|----------|-------------|\n| src/App.tsx | 30 | error | Duplicate ID 'footer' with Footer component's internal footer element. The App wraps Footer in a section with id=\"footer\", and Footer component also renders <footer id=\"footer\">. This violates HTML uniqueness and breaks anchor links. |\n| src/components/Highlights.tsx | 3 | warning | Unused import 'ChevronDown' from 'lucide-react'. |\n| src/components/Story.tsx | 10 | error | Type mismatch: Stat.icon expects string (icon name) but React component (e.g., Award) is provided. This will cause runtime issues if the component expects a string. |\n| vite.config.js | 0 | warning | Duplicate Vite configuration files (vite.config.js and vite.config.ts). Only one should exist. |\n| package.json | 7 | warning | Lint script is a dummy ('echo lint ok') and does not run any static analysis (ESLint, TypeScript). This prevents catching code quality issues. |\n| src/components/Navbar.tsx | 30 | info | The activeSection detection uses scroll position with a fixed offset (120). This may not be accurate for all screen sizes and could cause incorrect active link highlighting. |\n| src/components/Footer.tsx | 70 | info | Newsletter form submission uses alert() as placeholder. Should be replaced with actual API integration. |\n| package.json | 0 | warning | npm audit reports 2 vulnerabilities (1 moderate, 1 high). Run `npm audit fix` to address. |\n| src/components/ErrorBoundary.tsx | 14 | info | ErrorBoundary only logs errors to console. In production, integrate with error tracking service (e.g., Sentry). |\n| src/types/index.ts | 24 | error | Stat.icon is typed as string but used as React component in Story.tsx. Update type to `React.ComponentType<{ className?: string }>` or similar. |\n\n## Suggestions for Fix\n\n1. Remove the id=\"footer\" from either the section in App.tsx or the footer element in Footer.tsx to resolve duplicate ID.\n2. Delete the unused ChevronDown import in Highlights.tsx.\n3. Update the Stat interface in types/index.ts to accept a React component for icon, and adjust Story.tsx accordingly.\n4. Remove either vite.config.js or vite.config.ts to avoid configuration conflicts.\n5. Configure ESLint and enable TypeScript strict mode (strict: true, noUnusedLocals: true, noUnusedParameters: true) for real linting.\n6. Run `npm audit fix` to resolve the reported vulnerabilities.\n7. Replace the alert() in Footer's newsletter form with a proper API call and user feedback.\n8. Integrate an error tracking service (e.g., Sentry) in ErrorBoundary.componentDidCatch.\n9. Review the Reservation.tsx component (not provided) for similar issues.",
       "produced_by": "code_reviewer",
       "artifact_type": "report",
-      "created_at": "2026-11-28T18:21:14.149817Z"
+      "created_at": "2026-11-28T18:47:52.291253Z"
     },
     "debugger_fixes.md": {
       "name": "debugger_fixes.md",
@@ -246,63 +246,109 @@
       "duration_seconds": 151.26,
       "llm_calls": 0,
       "timestamp": "2026-11-28T18:21:14.150432Z"
+    },
+    {
+      "agent_role": "code_reviewer",
+      "stage": "COMPLETE",
+      "artifacts_produced": [
+        "review_report.md"
+      ],
+      "success": true,
+      "error_message": null,
+      "duration_seconds": 113.19,
+      "llm_calls": 0,
+      "timestamp": "2026-11-28T18:41:24.801003Z"
+    },
+    {
+      "agent_role": "code_reviewer",
+      "stage": "COMPLETE",
+      "artifacts_produced": [
+        "review_report.md"
+      ],
+      "success": true,
+      "error_message": null,
+      "duration_seconds": 114.01,
+      "llm_calls": 0,
+      "timestamp": "2026-11-28T18:47:52.292495Z"
     }
   ],
   "review_result": {
-    "verdict": "PASS",
+    "verdict": "PASS_WITH_WARNINGS",
     "build_success": true,
     "lint_success": true,
     "issues": [
       {
+        "file": "src/App.tsx",
+        "line": 30,
+        "severity": "error",
+        "description": "Duplicate ID 'footer' with Footer component's internal footer element. The App wraps Footer in a section with id=\"footer\", and Footer component also renders <footer id=\"footer\">. This violates HTML uniqueness and breaks anchor links."
+      },
+      {
         "file": "src/components/Highlights.tsx",
-        "line": 45,
+        "line": 3,
         "severity": "warning",
-        "description": "Using staticmap.png as placeholder for all menu item images - should use actual food photography"
+        "description": "Unused import 'ChevronDown' from 'lucide-react'."
       },
       {
         "file": "src/components/Story.tsx",
-        "line": 58,
+        "line": 10,
+        "severity": "error",
+        "description": "Type mismatch: Stat.icon expects string (icon name) but React component (e.g., Award) is provided. This will cause runtime issues if the component expects a string."
+      },
+      {
+        "file": "vite.config.js",
+        "line": 0,
         "severity": "warning",
-        "description": "Using staticmap.png as hero image for heritage section - should use actual restaurant interior/dining photo"
-      },
-      {
-        "file": "src/components/Reservation.tsx",
-        "line": 1,
-        "severity": "info",
-        "description": "File was skipped in context - unable to review reservation form validation and security"
-      },
-      {
-        "file": "src/components/Footer.tsx",
-        "line": 85,
-        "severity": "warning",
-        "description": "Newsletter form uses alert() for submission feedback - should use proper toast/notification system"
-      },
-      {
-        "file": "src/components/Navbar.tsx",
-        "line": 25,
-        "severity": "info",
-        "description": "Scroll listener uses passive: true but reads layout (offsetTop/offsetHeight) - consider IntersectionObserver for better performance"
+        "description": "Duplicate Vite configuration files (vite.config.js and vite.config.ts). Only one should exist."
       },
       {
         "file": "package.json",
-        "line": 12,
+        "line": 7,
         "severity": "warning",
-        "description": "npm audit reports 2 vulnerabilities (1 moderate, 1 high) - run npm audit fix --force to address"
+        "description": "Lint script is a dummy ('echo lint ok') and does not run any static analysis (ESLint, TypeScript). This prevents catching code quality issues."
       },
       {
-        "file": "src/components/Hero.tsx",
-        "line": 12,
+        "file": "src/components/Navbar.tsx",
+        "line": 30,
         "severity": "info",
-        "description": "Inline SVG pattern as data URI - consider moving to CSS background or separate asset for better caching"
+        "description": "The activeSection detection uses scroll position with a fixed offset (120). This may not be accurate for all screen sizes and could cause incorrect active link highlighting."
+      },
+      {
+        "file": "src/components/Footer.tsx",
+        "line": 70,
+        "severity": "info",
+        "description": "Newsletter form submission uses alert() as placeholder. Should be replaced with actual API integration."
+      },
+      {
+        "file": "package.json",
+        "line": 0,
+        "severity": "warning",
+        "description": "npm audit reports 2 vulnerabilities (1 moderate, 1 high). Run `npm audit fix` to address."
+      },
+      {
+        "file": "src/components/ErrorBoundary.tsx",
+        "line": 14,
+        "severity": "info",
+        "description": "ErrorBoundary only logs errors to console. In production, integrate with error tracking service (e.g., Sentry)."
+      },
+      {
+        "file": "src/types/index.ts",
+        "line": 24,
+        "severity": "error",
+        "description": "Stat.icon is typed as string but used as React component in Story.tsx. Update type to `React.ComponentType<{ className?: string }>` or similar."
       }
     ],
-    "summary": "Build and lint pass successfully. The application compiles without errors and follows React/TypeScript best practices. Security posture is good: no XSS vectors found, external links use rel=\"noopener noreferrer\", ErrorBoundary provides graceful failure handling, and CSP-compatible inline styles are used. Minor issues include placeholder images reused across components, alert() usage in newsletter form, and 2 npm vulnerabilities requiring attention.",
+    "summary": "The build passes but there are critical code quality issues: duplicate HTML IDs, type mismatches, unused imports, missing linting, and npm vulnerabilities. The duplicate footer ID breaks accessibility and anchor navigation. The Stat.icon type mismatch will cause runtime errors if the component expects a string. The lint script is non-functional, and there are two Vite config files. Additionally, the Reservation component was not provided for review.",
     "suggestions": [
-      "Replace staticmap.png placeholders with actual food/restaurant photography in Highlights and Story components",
-      "Replace alert() in Footer newsletter form with accessible toast notification system",
-      "Run 'npm audit fix --force' to resolve reported vulnerabilities",
-      "Consider migrating scroll-based active section detection to IntersectionObserver for better performance",
-      "Extract inline SVG pattern to CSS background-image or separate asset file for caching benefits"
+      "Remove the id=\"footer\" from either the section in App.tsx or the footer element in Footer.tsx to resolve duplicate ID.",
+      "Delete the unused ChevronDown import in Highlights.tsx.",
+      "Update the Stat interface in types/index.ts to accept a React component for icon, and adjust Story.tsx accordingly.",
+      "Remove either vite.config.js or vite.config.ts to avoid configuration conflicts.",
+      "Configure ESLint and enable TypeScript strict mode (strict: true, noUnusedLocals: true, noUnusedParameters: true) for real linting.",
+      "Run `npm audit fix` to resolve the reported vulnerabilities.",
+      "Replace the alert() in Footer's newsletter form with a proper API call and user feedback.",
+      "Integrate an error tracking service (e.g., Sentry) in ErrorBoundary.componentDidCatch.",
+      "Review the Reservation.tsx component (not provided) for similar issues."
     ]
   },
   "retry_count": 1,
@@ -310,7 +356,9 @@
   "branch_name": "",
   "user_feedback": [
     "Ingested 2 media assets from 'https://www.google.com/maps/place/Bab+Al+Rayan+Restaurant+%26+Cafeteria/@24.4717364' (Brand: 'Google Maps'). Assets saved to '/assets/scraped/'. See 'scraped_assets.md' for exact dimensions and CSS classes.",
-    "Use Gold and Black themed with middle East elements. Arabic accented / styled english fonts preferably.\nProceed."
+    "Use Gold and Black themed with middle East elements. Arabic accented / styled english fonts preferably.\nProceed.",
+    "Live Revision: 1. I dont see anywhere mentioned as AL Ain. Location is khalidiyah\n2. all food items has pic of google map.instead of dish.\n3. remove google map pin in logo too (updated: src/content/siteData.ts, src/components/Navbar.tsx, src/components/Footer.tsx, src/components/Story.tsx, src/components/Reservation.tsx)",
+    "Live Revision: Deploy to babalrayan-github page. (updated: vite.config.js, package.json, .github/workflows/deploy.yml)"
   ],
   "assets": [
     "/assets/scraped/staticmap.png",
@@ -325,10 +373,10 @@
   "paused_at_stage": "REVIEW",
   "paused_waiting_for": "revision",
   "thread_id": 1576284206781169785,
-  "deploy_repo_name": null,
-  "deploy_repo_url": null,
-  "deploy_live_url": null,
+  "deploy_repo_name": "in-a-new-repo",
+  "deploy_repo_url": "https://github.com/essakiraja/in-a-new-repo",
+  "deploy_live_url": "https://essakiraja.github.io/in-a-new-repo/",
   "deploy_cname": null,
   "created_at": "2026-11-28T17:10:42.774661Z",
-  "updated_at": "2026-11-28T18:21:14.150462Z"
+  "updated_at": "2026-11-28T18:47:52.292570Z"
 }

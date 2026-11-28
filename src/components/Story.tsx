@@ -2,21 +2,11 @@ import { MapPin, Users, Award, Clock, Sparkles } from 'lucide-react';
 import { siteData } from '../content/siteData';
 import type { StoryData, Stat } from '../types';
 
-const storyData: StoryData = {
-  title: 'A Legacy of',
-  subtitle: 'Flavor & Family',
-  paragraphs: [
-    'Since opening our doors in Al Ain, Bab Al Rayan has been more than a restaurant — it is a gathering place where generations meet over steaming karak and golden balaleet.',
-    'Our recipes travel through time: the slow-simmered foul medames, the crisp-edged chebab drizzled with date syrup, the charcoal-kissed mixed grill platters meant for sharing.',
-    'Every morning before sunrise, our kitchen awakens to prepare fresh dough, grind spices, and brew the karak that fuels the city. This is heritage you can taste.',
-  ],
-  image: './assets/scraped/staticmap.png',
-  imageAlt: 'Bab Al Rayan dining atmosphere with families enjoying traditional Emirati breakfast',
-};
+const storyData: StoryData = siteData.story;
 
 const stats: Stat[] = [
-  { label: 'Years Serving Al Ain', value: '15+', icon: Award },
-  { label: 'Happy Diners', value: '50K+', icon: Users },
+  { label: 'Years Serving Khalidiyah', value: '30+', icon: Award },
+  { label: 'Happy Diners', value: '15K+', icon: Users },
   { label: 'Signature Dishes', value: '24', icon: Sparkles },
   { label: 'Open Daily', value: '24/7', icon: Clock },
 ];
@@ -73,8 +63,8 @@ export function Story() {
 
             <div className="absolute -bottom-6 -left-6 md:-bottom-8 md:-left-8 p-6 md:p-8 rounded-2xl bg-white/10 dark:bg-sand-900/80 backdrop-blur-xl border border-white/20 dark:border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.3)] max-w-xs">
               <MapPin className="w-5 h-5 text-amber-400 mb-2" aria-hidden="true" />
-              <p className="text-white font-medium">Al Ain, Abu Dhabi</p>
-              <p className="text-slate-300 text-sm mt-1">Near Al Ain Mall, Al Jimi District</p>
+              <p className="text-white font-medium">Khalidiyah, Abu Dhabi</p>
+              <p className="text-slate-300 text-sm mt-1">Near Khalidiyah Mall, Al Maqam District</p>
             </div>
 
             <div className="absolute -top-6 -right-6 md:-top-8 md:-right-8 p-6 md:p-8 rounded-2xl bg-amber-500/20 backdrop-blur-xl border border-amber-400/30 shadow-[0_20px_50px_rgba(212,175,55,0.2)] max-w-xs">

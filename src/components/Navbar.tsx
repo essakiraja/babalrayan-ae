@@ -52,7 +52,7 @@ export default function Navbar() {
             aria-label="Bab Al Rayan Home"
           >
             <img
-              src="./assets/scraped/web_maps_icon_32dp.ico.png"
+              src={siteData.footer.logo}
               alt="Bab Al Rayan Logo"
               className="h-10 w-auto object-contain"
             />

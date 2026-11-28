@@ -1,14 +1,14 @@
 # Code Review Report
 
-**Verdict: PASS**
+**Verdict: PASS_WITH_WARNINGS**
 
 ## Build Check Results
 
 ### Install: ✅ PASS
 ```
-added 6 packages, and audited 140 packages in 12s
+added 29 packages, changed 1 package, and audited 169 packages in 22s
 
-25 packages are looking for funding
+30 packages are looking for funding
   run `npm fund` for details
 
 2 vulnerabilities (1 moderate, 1 high)
@@ -23,8 +23,8 @@ npm info using npm@10.1.0
 npm info using node@v20.9.0
 npm verb title npm prefix
 npm verb argv "prefix" "--global"
-npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_43_651Z-
-npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_43_651Z-debug-0.log
+npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_45_59_146Z-
+npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_45_59_146Z-debug-0.log
 npm verb exit 0
 npm info ok 
 npm verb cli C:\Program Files\nodejs\node.exe C:\Users\91900\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
@@ -32,42 +32,43 @@ npm info using npm@9.9.4
 npm info using node@v20.9.0
 npm verb title npm install
 npm verb argv "install"
-npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_44_381Z-
-npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_44_381Z-debug-0.log
-npm http fetch GET 200 https://registry.npmjs.org/react-scroll 1041ms (cache revalidated)
-npm http fetch GET 200 https://registry.npmjs.org/react 226ms (cache revalidated)
-npm http fetch GET 200 https://registry.npmjs.org/react-dom 235ms (cache revalidated)
-npm http fetch GET 200 https://registry.npmjs.org/lucide-react 300ms (cache revalidated)
-npm http fetch GET 200 https://registry.npmjs.org/@types%2freact-scroll 608ms (cache revalidated)
-npm http fetch GET 200 https://registry.npmjs.org/lodash.throttle 315ms (cache revalidated)
-npm http fetch GET 200 https://registry.npmjs.org/prop-types 923ms (cache revalidated)
-npm http fetch GET 200 https://registry.npmjs.org/react-is 252ms (cache revalidated)
-npm verb reify failed optional dependency E:\EITY\eity-core\workspace\build-113732497\node_modules\fsevents
-npm verb reify failed optional dependency E:\E
+npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_45_59_988Z-
+npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_45_59_988Z-debug-0.log
+npm http fetch GET 200 https://registry.npmjs.org/lucide-react 1017ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/react 242ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/gh-pages 549ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/async 277ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/globby 643ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/commander 650ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/filenamify 676ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/find-cache-dir 680ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/fs-extra 696ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/email-addresses 1065ms (cache miss)
+npm http fetch GET 20
 ```
 
 ### Build: ✅ PASS
 ```
-> bab-al-rayan-flagship@1.0.0 build
+> babalrayan@1.0.0 build
 > vite build
 
 vite v5.4.21 building for production...
 transforming...
-✓ 1628 modules transformed.
+✓ 1560 modules transformed.
 rendering chunks...
 computing gzip size...
 dist/index.html                   1.24 kB │ gzip:  0.64 kB
-dist/assets/index-NB3F0z4h.css   36.29 kB │ gzip:  6.24 kB
-dist/assets/index-B3SZOyXC.js   225.55 kB │ gzip: 65.89 kB
-✓ built in 4.66s
+dist/assets/index-BoxaYeYX.css   36.37 kB │ gzip:  6.25 kB
+dist/assets/index-BpeOGUMm.js   235.12 kB │ gzip: 67.85 kB
+✓ built in 5.06s
 
 npm verb cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
 npm info using npm@10.1.0
 npm info using node@v20.9.0
 npm verb title npm prefix
 npm verb argv "prefix" "--global"
-npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_57_959Z-
-npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_57_959Z-debug-0.log
+npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_22_626Z-
+npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_22_626Z-debug-0.log
 npm verb exit 0
 npm info ok 
 npm verb cli C:\Program Files\nodejs\node.exe C:\Users\91900\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
@@ -75,15 +76,15 @@ npm info using npm@9.9.4
 npm info using node@v20.9.0
 npm verb title npm run build
 npm verb argv "run" "build"
-npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_58_621Z-
-npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_18_58_621Z-debug-0.log
+npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_23_320Z-
+npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_23_320Z-debug-0.log
 npm verb exit 0
 npm info ok
 ```
 
 ### Lint: ✅ PASS
 ```
-> bab-al-rayan-flagship@1.0.0 lint
+> babalrayan@1.0.0 lint
 > echo 'lint ok'
 
 'lint ok'
@@ -92,8 +93,8 @@ npm info using npm@10.1.0
 npm info using node@v20.9.0
 npm verb title npm prefix
 npm verb argv "prefix" "--global"
-npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_19_04_834Z-
-npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_19_04_834Z-debug-0.log
+npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_29_985Z-
+npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_29_985Z-debug-0.log
 npm verb exit 0
 npm info ok 
 npm verb cli C:\Program Files\nodejs\node.exe C:\Users\91900\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
@@ -101,32 +102,39 @@ npm info using npm@9.9.4
 npm info using node@v20.9.0
 npm verb title npm run lint
 npm verb argv "run" "lint"
-npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_19_05_555Z-
-npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_19_05_555Z-debug-0.log
+npm verb logfile logs-max:10 dir:C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_30_728Z-
+npm verb logfile C:\Users\91900\AppData\Local\npm-cache\_logs\2026-11-28T18_46_30_728Z-debug-0.log
 npm verb exit 0
 npm info ok
 ```
 
 
 ## Summary
-Build and lint pass successfully. The application compiles without errors and follows React/TypeScript best practices. Security posture is good: no XSS vectors found, external links use rel="noopener noreferrer", ErrorBoundary provides graceful failure handling, and CSP-compatible inline styles are used. Minor issues include placeholder images reused across components, alert() usage in newsletter form, and 2 npm vulnerabilities requiring attention.
+The build passes but there are critical code quality issues: duplicate HTML IDs, type mismatches, unused imports, missing linting, and npm vulnerabilities. The duplicate footer ID breaks accessibility and anchor navigation. The Stat.icon type mismatch will cause runtime errors if the component expects a string. The lint script is non-functional, and there are two Vite config files. Additionally, the Reservation component was not provided for review.
 
 ## Issues
 
 | File | Line | Severity | Description |
 |------|------|----------|-------------|
-| src/components/Highlights.tsx | 45 | warning | Using staticmap.png as placeholder for all menu item images - should use actual food photography |
-| src/components/Story.tsx | 58 | warning | Using staticmap.png as hero image for heritage section - should use actual restaurant interior/dining photo |
-| src/components/Reservation.tsx | 1 | info | File was skipped in context - unable to review reservation form validation and security |
-| src/components/Footer.tsx | 85 | warning | Newsletter form uses alert() for submission feedback - should use proper toast/notification system |
-| src/components/Navbar.tsx | 25 | info | Scroll listener uses passive: true but reads layout (offsetTop/offsetHeight) - consider IntersectionObserver for better performance |
-| package.json | 12 | warning | npm audit reports 2 vulnerabilities (1 moderate, 1 high) - run npm audit fix --force to address |
-| src/components/Hero.tsx | 12 | info | Inline SVG pattern as data URI - consider moving to CSS background or separate asset for better caching |
+| src/App.tsx | 30 | error | Duplicate ID 'footer' with Footer component's internal footer element. The App wraps Footer in a section with id="footer", and Footer component also renders <footer id="footer">. This violates HTML uniqueness and breaks anchor links. |
+| src/components/Highlights.tsx | 3 | warning | Unused import 'ChevronDown' from 'lucide-react'. |
+| src/components/Story.tsx | 10 | error | Type mismatch: Stat.icon expects string (icon name) but React component (e.g., Award) is provided. This will cause runtime issues if the component expects a string. |
+| vite.config.js | 0 | warning | Duplicate Vite configuration files (vite.config.js and vite.config.ts). Only one should exist. |
+| package.json | 7 | warning | Lint script is a dummy ('echo lint ok') and does not run any static analysis (ESLint, TypeScript). This prevents catching code quality issues. |
+| src/components/Navbar.tsx | 30 | info | The activeSection detection uses scroll position with a fixed offset (120). This may not be accurate for all screen sizes and could cause incorrect active link highlighting. |
+| src/components/Footer.tsx | 70 | info | Newsletter form submission uses alert() as placeholder. Should be replaced with actual API integration. |
+| package.json | 0 | warning | npm audit reports 2 vulnerabilities (1 moderate, 1 high). Run `npm audit fix` to address. |
+| src/components/ErrorBoundary.tsx | 14 | info | ErrorBoundary only logs errors to console. In production, integrate with error tracking service (e.g., Sentry). |
+| src/types/index.ts | 24 | error | Stat.icon is typed as string but used as React component in Story.tsx. Update type to `React.ComponentType<{ className?: string }>` or similar. |
 
 ## Suggestions for Fix
 
-1. Replace staticmap.png placeholders with actual food/restaurant photography in Highlights and Story components
-2. Replace alert() in Footer newsletter form with accessible toast notification system
-3. Run 'npm audit fix --force' to resolve reported vulnerabilities
-4. Consider migrating scroll-based active section detection to IntersectionObserver for better performance
-5. Extract inline SVG pattern to CSS background-image or separate asset file for caching benefits
+1. Remove the id="footer" from either the section in App.tsx or the footer element in Footer.tsx to resolve duplicate ID.
+2. Delete the unused ChevronDown import in Highlights.tsx.
+3. Update the Stat interface in types/index.ts to accept a React component for icon, and adjust Story.tsx accordingly.
+4. Remove either vite.config.js or vite.config.ts to avoid configuration conflicts.
+5. Configure ESLint and enable TypeScript strict mode (strict: true, noUnusedLocals: true, noUnusedParameters: true) for real linting.
+6. Run `npm audit fix` to resolve the reported vulnerabilities.
+7. Replace the alert() in Footer's newsletter form with a proper API call and user feedback.
+8. Integrate an error tracking service (e.g., Sentry) in ErrorBoundary.componentDidCatch.
+9. Review the Reservation.tsx component (not provided) for similar issues.

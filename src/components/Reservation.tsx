@@ -115,7 +115,7 @@ export default function Reservation() {
                     name="time"
                     value={formData.time}
                     onChange={handleChange}
-                    className="appearance-none w-full px-4 py-3 pr-12 rounded-xl bg-white/5 border border-white/10 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 focus:outline-none text-white transition-all duration-300 cursor-pointer"
+                    className="appearance-none w-full px-4 py-3 pr-12 rounded-xl bg-white border border-white/10 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 focus:outline-none text-white transition-all duration-300 cursor-pointer"
                     required
                   >
                     <option value="" disabled>Select a time</option>
@@ -259,7 +259,7 @@ export default function Reservation() {
             <div className="grid sm:grid-cols-3 gap-4 mb-8 text-left">
               <div className="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/10">
                 <MapPin className="w-5 h-5 text-amber-400" />
-                <span className="text-sm text-slate-300">{siteData.contact?.address || 'Al Ain, UAE'}</span>
+                <span className="text-sm text-slate-300">{siteData.contact?.address || 'Khalidiyah, Abu Dhabi, UAE'}</span>
               </div>
               <div className="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/10">
                 <Phone className="w-5 h-5 text-amber-400" />
@@ -288,7 +288,7 @@ export default function Reservation() {
           >
             <MapPin className="w-8 h-8 mx-auto mb-3 text-amber-400 group-hover:scale-110 transition-transform" />
             <h4 className="font-serif text-xl text-white mb-1">Find Us</h4>
-            <p className="text-slate-400 text-sm">{siteData.contact?.address || 'Al Ain, Abu Dhabi, UAE'}</p>
+            <p className="text-slate-400 text-sm">{siteData.contact?.address || 'Khalidiyah, Abu Dhabi, UAE'}</p>
           </a>
           <a
             href={`tel:${siteData.contact?.phone || '+97137654321'}`}
